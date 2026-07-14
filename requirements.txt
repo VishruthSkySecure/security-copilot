@@ -1,0 +1,6 @@
+# Frontend runtime prerequisites (this project has no Python dependencies).
+# Install JavaScript packages from package.json with: npm install
+#
+# Node.js >= 20
+# npm >= 10
+
